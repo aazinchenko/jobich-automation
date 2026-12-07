@@ -1,24 +1,24 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "  As a visitor
   I want the footer links to be visible
-  So that I can reach legal info, contacts and social channels","644","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
-"","1828","completingWizardReachesResultsScreen","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.WizardFlowTest","All","ch.jobich.automation.WizardFlowTest","completingWizardReachesResultsScreen"
-"","350","homePageTitleContainsJobich","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.FirstBrowserTest","All","ch.jobich.automation.FirstBrowserTest","homePageTitleContainsJobich"
+  So that I can reach legal info, contacts and social channels","747","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
 "  As a visitor
   I want the footer links to be visible
-  So that I can reach legal info, contacts and social channels","439","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
+  So that I can reach legal info, contacts and social channels","586","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
+"","1043","searchByCriteriaReturnsResults","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.SearchWithCriteriaTest","All","ch.jobich.automation.SearchWithCriteriaTest","searchByCriteriaReturnsResults"
+"","1868","completingWizardReachesResultsScreen","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.WizardFlowTest","All","ch.jobich.automation.WizardFlowTest","completingWizardReachesResultsScreen"
 "  As a visitor
   I want the footer links to be visible
-  So that I can reach legal info, contacts and social channels","822","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
-"","426","searchByTeacherReturnsResults","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.JobsApiTest","All","ch.jobich.automation.JobsApiTest","searchByTeacherReturnsResults"
-"","1492","searchByCriteriaReturnsResults","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.SearchWithCriteriaTest","All","ch.jobich.automation.SearchWithCriteriaTest","searchByCriteriaReturnsResults"
+  So that I can reach legal info, contacts and social channels","587","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
+"","464","homePageTitleContainsJobich","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.FirstBrowserTest","All","ch.jobich.automation.FirstBrowserTest","homePageTitleContainsJobich"
 "  As a visitor
   I want the footer links to be visible
-  So that I can reach legal info, contacts and social channels","458","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
-"","1015","completingWizardShowsMatchingJobs","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.WizardFlowTest","All","ch.jobich.automation.WizardFlowTest","completingWizardShowsMatchingJobs"
+  So that I can reach legal info, contacts and social channels","787","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
 "  As a visitor
   I want the footer links to be visible
-  So that I can reach legal info, contacts and social channels","424","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
+  So that I can reach legal info, contacts and social channels","1208","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
 "  As a visitor
   I want the footer links to be visible
-  So that I can reach legal info, contacts and social channels","453","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
+  So that I can reach legal info, contacts and social channels","585","Footer link is visible","","2026-12-07","passed","2026-12-07","","Footer links on the home page","Footer link is visible",""
+"","1472","completingWizardShowsMatchingJobs","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.WizardFlowTest","All","ch.jobich.automation.WizardFlowTest","completingWizardShowsMatchingJobs"
+"","707","searchByTeacherReturnsResults","Jobich QA Automation Suite","2026-12-07","passed","2026-12-07","ch.jobich.automation.JobsApiTest","All","ch.jobich.automation.JobsApiTest","searchByTeacherReturnsResults"
